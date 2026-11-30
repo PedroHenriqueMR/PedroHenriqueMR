@@ -31,4 +31,4 @@
 
 ## 📫 Contato
 
-- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/pedro-henrique-4898861b0/)
+- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/in/pedro-martins-4898861b0/)
